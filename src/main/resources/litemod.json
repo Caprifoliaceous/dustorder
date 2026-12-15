@@ -1,0 +1,12 @@
+{
+  "name": "DustOrder",
+  "displayName": "DustOrder",
+  "version": "1.0.0",
+  "author": "LiteLoader 1.12.2 port of Pistorder by Fallen_Breath",
+  "mcversion": "1.12.2",
+  "revision": "1",
+  "description": "Client-side redstone dust update order display. Right-click a redstone dust block with an empty hand to show the HashSet iteration order of itself and its six neighbors.",
+  "mixinConfigs": [
+    "mixins.dustorder.json"
+  ]
+}

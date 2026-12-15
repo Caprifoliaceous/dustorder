@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dustorder.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.7",
+  "refmap": "mixins.dustorder.refmap.json",
+  "client": [
+    "PlayerControllerMPMixin",
+    "EntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

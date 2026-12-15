@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "dustorder/mixin/PlayerControllerMPMixin": {
+      "processRightClickBlock": "Lbsa;a(Lbud;Lbsb;Let;Lfa;Lbhe;Lub;)Lud;"
+    },
+    "dustorder/mixin/EntityRendererMixin": {
+      "renderWorldPass(IFJ)V": "Lbuq;a(IFJ)V",
+      "Lnet/minecraft/profiler/Profiler;endStartSection(Ljava/lang/String;)V": "Lrl;c(Ljava/lang/String;)V"
+    }
+  }
+}

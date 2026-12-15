@@ -1,0 +1,7 @@
+DustOrder (LiteLoader 1.12.2)
+
+The world-text rendering and right-click interaction follow the Pistorder
+LiteLoader port (utils.StringDrawer derived from Pistorder by Fallen_Breath
+and contributors, https://github.com/Fallen-Breath/pistorder, licensed under
+the GNU Lesser General Public License v3.0,
+https://www.gnu.org/licenses/lgpl-3.0.txt).
